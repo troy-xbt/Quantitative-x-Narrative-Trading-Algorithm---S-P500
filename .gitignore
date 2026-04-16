@@ -1,0 +1,40 @@
+# =============================================================
+#  S&P 500 Screener -- .gitignore
+#  Files excluded from the public repository
+# =============================================================
+
+# --- Personal configuration (contains email/password) --------
+set_env.bat
+config.py
+
+# --- Personal scan history ------------------------------------
+alerts/
+logs/
+screener.log
+
+# --- Generated prompt/response files -------------------------
+macro_prompts/
+macro_response_*.txt
+
+# --- Backtest output (personal run data) ---------------------
+backtest_results/
+
+# --- Python cache files --------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# --- Claude Code session files -------------------------------
+.claude.json
+.claude/
+
+# --- IDE / OS junk -------------------------------------------
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db

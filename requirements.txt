@@ -1,0 +1,8 @@
+# S&P 500 Macro/Technical Screener - Python Dependencies
+# Install all at once with: pip install -r requirements.txt
+
+yfinance          # Free stock price, volume, and financial data from Yahoo Finance
+ta                # Technical analysis library (RSI, MACD, Bollinger Bands, etc.)
+pandas            # Data manipulation and analysis (tables, filtering, calculations)
+numpy             # Numerical computing (math operations on arrays of data)
+plyer             # Cross-platform notifications (Windows desktop toast alerts)
